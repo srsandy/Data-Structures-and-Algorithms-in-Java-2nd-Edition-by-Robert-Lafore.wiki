@@ -18,8 +18,11 @@ The subject line contains a succinct description of the change.
 * refactored (formatting, missing semicolons, …)
 * chored (maintain)
 
-#### Allowed `<parentFolderName>` (REQUIRED)
+#### Allowed `<parentFolderName>` text (REQUIRED)
 The parent folder name should be the just parent folder of the file you are modifying. For example: If you have modified Hollow Rombus folder your parent folder name will be Patterns.
+
+#### `<fileName>` text (REQUIRED)
+You must provide the full file name with proper extension
 
 #### `<subject>` text (REQUIRED)
 * use imperative, past tense: “changed” not “change” nor “changes”
